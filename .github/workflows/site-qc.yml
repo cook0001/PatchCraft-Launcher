@@ -1,0 +1,40 @@
+name: Site & Installer Script QC
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-qc-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  qc:
+    name: Validate Pages, JSON & Shell Installers
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Validate CNAME, HTML, JSON, and installer scripts
+        run: |
+          set -euo pipefail
+          test "$(tr -d '[:space:]' < docs/CNAME)" = "launcher.patchcraft.dev"
+          test -s docs/index.html
+          bash -n docs/install.sh docs/deck-install.sh docs/osrs-ping.sh docs/rs3-ping.sh
+          python3 -c '
+          import glob, json
+          for p in sorted(glob.glob("docs/*.json")):
+              with open(p, encoding="utf-8") as fh:
+                  json.load(fh)
+              print("OK:", p)
+          '
