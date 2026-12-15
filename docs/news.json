@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:30:02.431Z",
+  "generatedAt": "2026-12-15T11:17:34.548Z",
   "siteUrl": "https://launcher.patchcraft.dev/",
   "publicRepo": "cook0001/Patchcraft-Launcher",
   "latestVersion": "2.0.3",
@@ -390,8 +390,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.4.7",
-      "ctaLabel": "View v1.4.7 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.4.6",
@@ -422,8 +422,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.4.6",
-      "ctaLabel": "View v1.4.6 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.4.5",
@@ -452,8 +452,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.4.5",
-      "ctaLabel": "View v1.4.5 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.4.4",
@@ -477,8 +477,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.4.4",
-      "ctaLabel": "View v1.4.4 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.4.3",
@@ -515,8 +515,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.4.3",
-      "ctaLabel": "View v1.4.3 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.4.2",
@@ -552,8 +552,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.4.2",
-      "ctaLabel": "View v1.4.2 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.4.1",
@@ -584,8 +584,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.4.1",
-      "ctaLabel": "View v1.4.1 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.4.0",
@@ -619,8 +619,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.4.0",
-      "ctaLabel": "View v1.4.0 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.3.0",
@@ -646,8 +646,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.3.0",
-      "ctaLabel": "View v1.3.0 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.2.0",
@@ -672,8 +672,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.2.0",
-      "ctaLabel": "View v1.2.0 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.1.0",
@@ -698,8 +698,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.1.0",
-      "ctaLabel": "View v1.1.0 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     },
     {
       "id": "release-v1.0.0",
@@ -725,8 +725,8 @@
           ]
         }
       ],
-      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.0.0",
-      "ctaLabel": "View v1.0.0 on GitHub"
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases",
+      "ctaLabel": "Browse GitHub Releases"
     }
   ]
 }
