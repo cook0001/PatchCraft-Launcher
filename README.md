@@ -129,7 +129,7 @@ tar -xzf patchcraft-launcher-2.0.3.tar.gz
 
 Report bugs or request features on [GitHub Issues](https://github.com/cook0001/Patchcraft-Launcher/issues) or [GitHub Discussions](https://github.com/cook0001/Patchcraft-Launcher/discussions) (or use **Community → Report Issue** inside the app).
 
-PatchCraft Launcher is free with no paywalls. Optional hosting tips are welcome on [Ko-fi](https://ko-fi.com/patchcraft). See [PRIVACY.md](PRIVACY.md) for local data handling details.
+PatchCraft Launcher is free with no paywalls. Optional support is welcome via [GitHub Sponsors](https://github.com/sponsors/cook0001) or [Ko-fi](https://ko-fi.com/patchcraft). See [PRIVACY.md](PRIVACY.md) for local data handling details.
 
 ## License
 
