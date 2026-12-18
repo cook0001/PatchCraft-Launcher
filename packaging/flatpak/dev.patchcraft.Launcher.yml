@@ -65,8 +65,8 @@ modules:
       - install -Dm644 icon-32.png /app/share/icons/hicolor/32x32/apps/dev.patchcraft.Launcher.png
     sources:
       - type: archive
-        url: https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/patchcraft-launcher-2.0.3.tar.gz
-        sha256: 806a1c8974a52a3c78b5c83bf5b3a10fab235162be0ae138ca33011790b6875d
+        url: https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.4/patchcraft-launcher-2.0.4.tar.gz
+        sha256: 68c8f7f486e973ba1cb10899da37ac73ac588de9e245c90e6ab628877dfc3686
         dest: app-bundle
         only-arches:
           - x86_64
@@ -80,26 +80,26 @@ modules:
       - type: file
         path: dev.patchcraft.Launcher.metainfo.xml
       - type: file
-        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.3/LICENSE
+        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.4/LICENSE
         dest-filename: LICENSE
         sha256: ff92fc58658224d3b9f21b9b8113be9113ca9a418e3b565ae91f4931101dafa1
       - type: file
-        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.3/resources/icons/512x512.png
+        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.4/resources/icons/512x512.png
         dest-filename: icon-512.png
         sha256: 49857c366b714b38cd4d3a2de792244dd171e21961cf055260fa0d43710cbc40
       - type: file
-        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.3/resources/icons/256x256.png
+        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.4/resources/icons/256x256.png
         dest-filename: icon-256.png
         sha256: 3a57e973cf2eccae25573ff3355aa4468ac63d4a0a450de4a8f8d7f8b192d3a3
       - type: file
-        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.3/resources/icons/128x128.png
+        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.4/resources/icons/128x128.png
         dest-filename: icon-128.png
         sha256: 1efd015d3efa8b6ba3fafc3b027714faeef3ad19270218dfd83412d1d5ca8b54
       - type: file
-        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.3/resources/icons/64x64.png
+        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.4/resources/icons/64x64.png
         dest-filename: icon-64.png
         sha256: 38fb2f18b2b55be629cff69c3d96ac3fe505243c572a5791012b74116f84259b
       - type: file
-        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.3/resources/icons/32x32.png
+        url: https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/v2.0.4/resources/icons/32x32.png
         dest-filename: icon-32.png
         sha256: 9bb6565b7f13a74f90e1aadcad25f0bd3a5b65d9095375c957dc63883fce3a93

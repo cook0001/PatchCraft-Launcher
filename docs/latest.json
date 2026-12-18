@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.3",
-  "tagName": "v2.0.3",
-  "publishedAt": "2026-12-03T06:25:13.001Z",
-  "htmlUrl": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.3",
-  "releaseNotes": "### Added\n- **Auto-Updater**: Harden non-forced auto-updater, channel detection, and latest.json feed\n\n### Changed\n- **Dependabot**: Add concurrency group to dependabot-automerge workflow\n- **Dependencies**: Sync package-lock.json\n- **Dependabot**: Ignore oxlint >=1.95.0 due to SIGILL on gh-runner\n- Chore(deps)(deps-dev): bump vite from 8.3.8 to 8.4.0\n- Chore(deps)(deps-dev): bump electron from 45.4.1 to 45.5.0\n- Fix jq argument piping in Dependabot auto-merge workflow\n- Group Dependabot minor/patch updates and add auto-merge\n- Add plugins.patchcraft.dev link to launcher navigation\n- Sync navbar release labels and apply report-worker lockfile update\n- Add t2oclp.patchcraft.dev link to launcher navigation",
+  "version": "2.0.4",
+  "tagName": "v2.0.4",
+  "publishedAt": "2026-12-18T11:35:52.662Z",
+  "htmlUrl": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.4",
+  "releaseNotes": "### Fixed\n- **Dependencies**: Override vulnerable `minimatch` and `tar` versions and update `ws` and `electron` (45.7.0)\n- **Website**: Update launcher.patchcraft.dev navigation versions, pre-v1.4.8 changelog links, and ARM64 release link\n\n### Changed\n- **Dependencies**: Update `bytenode` (2.2.0), `vite` (8.4.2), `sharp` (0.35.6), and minor/patch dev dependencies\n- **CI**: Allowlist public-shell site QC and PatchCraft site-sync workflows",
   "checksums": {
     "name": "SHA256SUMS.txt",
-    "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/SHA256SUMS.txt"
+    "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.4/SHA256SUMS.txt"
   },
   "assets": {
     "x64": {
       "appImage": {
-        "name": "PatchCraft-Launcher-2.0.3.AppImage",
-        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/PatchCraft-Launcher-2.0.3.AppImage",
-        "size": 119605554,
-        "sha256": "c68e4e3c289f25de4aa000559c3b8ecbbab9229910c649f9ddb51fa582fa6c78"
+        "name": "PatchCraft-Launcher-2.0.4.AppImage",
+        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.4/PatchCraft-Launcher-2.0.4.AppImage",
+        "size": 119721187,
+        "sha256": "34d35f2e1f324453cefabb26abd67e4afe0a8de707d839ea43f55755004662aa"
       },
       "deb": {
-        "name": "patchcraft-launcher_2.0.3_amd64.deb",
-        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/patchcraft-launcher_2.0.3_amd64.deb",
-        "size": 102672472,
-        "sha256": "d665b88f1aec8a8daede8b3db92cb126c12e830b29e23ff71609d3fa5d37e69f"
+        "name": "patchcraft-launcher_2.0.4_amd64.deb",
+        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.4/patchcraft-launcher_2.0.4_amd64.deb",
+        "size": 102763252,
+        "sha256": "90aef3a1a0fe4b6e42a6f9cc45531de376cf05ec7e13fc69f22342fcab83f280"
       },
       "rpm": {
-        "name": "patchcraft-launcher-2.0.3.x86_64.rpm",
-        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/patchcraft-launcher-2.0.3.x86_64.rpm",
-        "size": 91779737,
-        "sha256": "9fcf426233cefb288a8f2df08038bff8074c7a44993e7039354da14681fdf45c"
+        "name": "patchcraft-launcher-2.0.4.x86_64.rpm",
+        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.4/patchcraft-launcher-2.0.4.x86_64.rpm",
+        "size": 91819681,
+        "sha256": "5caeb3c6c3a6052b0b37debea8d39abdccb0f095dfb03ea42d9d08ed0f75ef46"
       },
       "pacman": {
-        "name": "patchcraft-launcher-2.0.3.x64.pacman",
-        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/patchcraft-launcher-2.0.3.x64.pacman",
-        "size": 94346204,
-        "sha256": "b7df98ba909bf87bf5616e8b57d21bd83ebcb59560d51151f947ef2a0034cf15"
+        "name": "patchcraft-launcher-2.0.4.x64.pacman",
+        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.4/patchcraft-launcher-2.0.4.x64.pacman",
+        "size": 94405224,
+        "sha256": "d2b0fcc34e82dae33f3f10d4ffaac767c930530457f31854b26f1839c7cbe5c7"
       },
       "tar": {
-        "name": "patchcraft-launcher-2.0.3.tar.gz",
-        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/patchcraft-launcher-2.0.3.tar.gz",
-        "size": 121819855,
-        "sha256": "806a1c8974a52a3c78b5c83bf5b3a10fab235162be0ae138ca33011790b6875d"
+        "name": "patchcraft-launcher-2.0.4.tar.gz",
+        "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.4/patchcraft-launcher-2.0.4.tar.gz",
+        "size": 121948491,
+        "sha256": "68c8f7f486e973ba1cb10899da37ac73ac588de9e245c90e6ab628877dfc3686"
       }
     }
   }

@@ -28,8 +28,8 @@ sudo apt install -y patchcraft-launcher
 Or install the standalone `.deb` from [Releases](https://github.com/cook0001/Patchcraft-Launcher/releases):
 
 ```bash
-curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/patchcraft-launcher_2.0.3_amd64.deb
-sudo apt install ./patchcraft-launcher_2.0.3_amd64.deb
+curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/patchcraft-launcher_2.0.4_amd64.deb
+sudo apt install ./patchcraft-launcher_2.0.4_amd64.deb
 ```
 
 ### Fedora, Nobara, RHEL, and openSUSE (Signed RPM Repo)
@@ -92,19 +92,19 @@ curl -sSL https://launcher.patchcraft.dev/deck-install.sh | bash
 ### AppImage and Portable Tarball
 
 ```bash
-curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/PatchCraft-Launcher-2.0.3.AppImage
-chmod +x PatchCraft-Launcher-2.0.3.AppImage
-./PatchCraft-Launcher-2.0.3.AppImage
+curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/PatchCraft-Launcher-2.0.4.AppImage
+chmod +x PatchCraft-Launcher-2.0.4.AppImage
+./PatchCraft-Launcher-2.0.4.AppImage
 ```
 
 Tarball with SHA-256 verification:
 
 ```bash
-curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/patchcraft-launcher-2.0.3.tar.gz
+curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/patchcraft-launcher-2.0.4.tar.gz
 curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/SHA256SUMS.txt
 sha256sum -c SHA256SUMS.txt --ignore-missing
-tar -xzf patchcraft-launcher-2.0.3.tar.gz
-./patchcraft-launcher-2.0.3/patchcraft-launcher
+tar -xzf patchcraft-launcher-2.0.4.tar.gz
+./patchcraft-launcher-2.0.4/patchcraft-launcher
 ```
 
 ## What It Includes

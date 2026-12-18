@@ -6,7 +6,20 @@
     <atom:link href="https://launcher.patchcraft.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Releases, packaging updates, and maintainer announcements for PatchCraft Launcher (unofficial Linux launcher for RuneScape &amp; Jagex Accounts).</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>PatchCraft Launcher v2.0.4</title>
+      <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.4</link>
+      <guid isPermaLink="false">release-v2.0.4</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Release</category>
+      <description>Dependencies: Override vulnerable minimatch and tar versions and update ws and electron (45.7.0); Website: Update launcher.patchcraft.dev navigation versions, pre-v1.4.8 changelog links, and ARM64 release...
+
+- Fixed: Dependencies: Override vulnerable minimatch and tar versions and update ws and electron (45.7.0)
+- Fixed: Website: Update launcher.patchcraft.dev navigation versions, pre-v1.4.8 changelog links, and ARM64 release link
+- Changed: Dependencies: Update bytenode (2.2.0), vite (8.4.2), sharp (0.35.6), and minor/patch dev dependencies
+- Changed: CI: Allowlist public-shell site QC and PatchCraft site-sync workflows</description>
+    </item>
     <item>
       <title>PatchCraft Launcher v2.0.3</title>
       <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.3</link>
@@ -279,20 +292,6 @@
 - Added: Flathub &amp; AppStream Compliance: Updated AppStream metainfo specification to satisfy 100% of Flathub Quality Guidelines with zero validation warnings.
 - Changed: Re-architected Debian packaging rules to install dual desktop entries and multi-resolution application icons.
 - Changed: Updated automated updater to handle in-place AppImage updates with SHA-256 verification and distribution-aware notifications.</description>
-    </item>
-    <item>
-      <title>PatchCraft Launcher v1.3.0</title>
-      <link>https://github.com/cook0001/Patchcraft-Launcher/releases</link>
-      <guid isPermaLink="false">release-v1.3.0</guid>
-      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
-      <category>Release</category>
-      <description>World Latency &amp; Ping Prober: Concurrently probes active RuneScape 3 (Worlds 1–141) and Old School RuneScape (Worlds 301–599) servers in ~1.2 seconds with regional filtering and color-coded latency badges;...
-
-- Added: World Latency &amp; Ping Prober: Concurrently probes active RuneScape 3 (Worlds 1–141) and Old School RuneScape (Worlds 301–599) servers in ~1.2 seconds with regional filtering and color-coded latency badges.
-- Added: Standalone Ping CLI Tools: Added parallel Bash scripts (rs3-ping.sh and osrs-ping.sh) for headless terminal benchmarking.
-- Added: Community Resources &amp; Tools Directory: Built-in player tool hub supporting RuneScape 3, Old School RuneScape, and RuneScape: Dragonwilds (including RuneKit, Alt1, PvME, and GE Tracker).
-- Added: Older Linux Hardware &amp; Low-Spec Performance Mode: GPU optimization mode disabling heavy visual blurs and continuous animations, forcing hardware acceleration on older GPUs, and optimizing OSRS memory limits on low-RAM systems.
-- Added: Mesa Compatibility &amp; DRI Fallback: Integrated settings toggles for OpenGL compatibility mode and legacy DRI driver fallbacks.</description>
     </item>
   </channel>
 </rss>

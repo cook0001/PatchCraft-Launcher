@@ -1,12 +1,43 @@
 {
-  "generatedAt": "2026-12-15T11:17:34.548Z",
+  "generatedAt": "2026-12-18T11:22:22.268Z",
   "siteUrl": "https://launcher.patchcraft.dev/",
   "publicRepo": "cook0001/Patchcraft-Launcher",
-  "latestVersion": "2.0.3",
-  "totalCount": 23,
-  "releaseCount": 20,
+  "latestVersion": "2.0.4",
+  "totalCount": 24,
+  "releaseCount": 21,
   "announcementCount": 3,
   "items": [
+    {
+      "id": "release-v2.0.4",
+      "kind": "release",
+      "categoryLabel": "Release",
+      "version": "2.0.4",
+      "title": "PatchCraft Launcher v2.0.4",
+      "dateIso": "2026-12-18",
+      "displayDate": "Dec 18, 2026",
+      "badge": "v2.0.4",
+      "pinned": false,
+      "summary": "Dependencies: Override vulnerable minimatch and tar versions and update ws and electron (45.7.0); Website: Update launcher.patchcraft.dev navigation versions, pre-v1.4.8 changelog links, and ARM64 release...",
+      "highlightCount": 4,
+      "sections": [
+        {
+          "heading": "Fixed",
+          "bullets": [
+            "**Dependencies**: Override vulnerable `minimatch` and `tar` versions and update `ws` and `electron` (45.7.0)",
+            "**Website**: Update launcher.patchcraft.dev navigation versions, pre-v1.4.8 changelog links, and ARM64 release link"
+          ]
+        },
+        {
+          "heading": "Changed",
+          "bullets": [
+            "**Dependencies**: Update `bytenode` (2.2.0), `vite` (8.4.2), `sharp` (0.35.6), and minor/patch dev dependencies",
+            "**CI**: Allowlist public-shell site QC and PatchCraft site-sync workflows"
+          ]
+        }
+      ],
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.4",
+      "ctaLabel": "View v2.0.4 on GitHub"
+    },
     {
       "id": "release-v2.0.3",
       "kind": "release",

@@ -59,6 +59,12 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="2.0.4" date="2026-12-18" type="stable">
+      <url type="details">https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.4</url>
+      <description>
+        <p>Dependencies: Override vulnerable minimatch and tar versions and update ws and electron (45.7.0); Website: Update launcher.patchcraft.dev navigation versions, pre-v1.4.8 changelog links, and ARM64 release link; Dependencies: Update bytenode (2.2.0), vite (8.4.2), sharp (0.35.6), and minor/patch dev dependencies; CI: Allowlist public-shell site QC and PatchCraft site-sync workflows.</p>
+      </description>
+    </release>
     <release version="2.0.3" date="2026-12-02" type="stable">
       <url type="details">https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.3</url>
       <description>

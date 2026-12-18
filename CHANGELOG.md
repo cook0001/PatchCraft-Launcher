@@ -5,6 +5,18 @@ All notable changes to the **PatchCraft Launcher** project will be documented in
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.4] - 2026-12-18
+
+### Fixed
+- **Dependencies**: Override vulnerable `minimatch` and `tar` versions and update `ws` and `electron` (45.7.0)
+- **Website**: Update launcher.patchcraft.dev navigation versions, pre-v1.4.8 changelog links, and ARM64 release link
+
+### Changed
+- **Dependencies**: Update `bytenode` (2.2.0), `vite` (8.4.2), `sharp` (0.35.6), and minor/patch dev dependencies
+- **CI**: Allowlist public-shell site QC and PatchCraft site-sync workflows
+
+---
+
 ## [2.0.3] - 2026-12-02
 
 ### Added
