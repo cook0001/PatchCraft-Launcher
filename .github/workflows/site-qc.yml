@@ -25,16 +25,50 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Validate CNAME, HTML, JSON, and installer scripts
+      - name: Validate CNAME, HTML, JSON, installers, and packaging parity
         run: |
           set -euo pipefail
           test "$(tr -d '[:space:]' < docs/CNAME)" = "launcher.patchcraft.dev"
           test -s docs/index.html
           bash -n docs/install.sh docs/deck-install.sh docs/osrs-ping.sh docs/rs3-ping.sh
-          python3 -c '
-          import glob, json
+          shellcheck -x docs/install.sh docs/deck-install.sh docs/osrs-ping.sh docs/rs3-ping.sh
+          python3 - <<'PY'
+          import glob, json, re, sys
           for p in sorted(glob.glob("docs/*.json")):
               with open(p, encoding="utf-8") as fh:
                   json.load(fh)
               print("OK:", p)
-          '
+
+          latest = json.load(open("docs/latest.json", encoding="utf-8"))
+          ver = latest["version"]
+          deb_sha = latest["assets"]["x64"]["deb"]["sha256"]
+          tar_sha = latest["assets"]["x64"]["tar"]["sha256"]
+
+          pkgbuild = open("packaging/aur/PKGBUILD", encoding="utf-8").read()
+          srcinfo = open("packaging/aur/.SRCINFO", encoding="utf-8").read()
+          spec = open("packaging/rpm/patchcraft-launcher.spec", encoding="utf-8").read()
+          flatpak = open("packaging/flatpak/dev.patchcraft.Launcher.yml", encoding="utf-8").read()
+
+          errors = []
+          if f"pkgver={ver}" not in pkgbuild:
+              errors.append(f"packaging/aur/PKGBUILD pkgver != {ver}")
+          if deb_sha not in pkgbuild:
+              errors.append("packaging/aur/PKGBUILD deb sha256 != docs/latest.json")
+          if f"pkgver = {ver}" not in srcinfo:
+              errors.append(f"packaging/aur/.SRCINFO pkgver != {ver}")
+          if deb_sha not in srcinfo:
+              errors.append("packaging/aur/.SRCINFO deb sha256 != docs/latest.json")
+          if not re.search(rf"^Version:\s*{re.escape(ver)}\s*$", spec, re.MULTILINE):
+              errors.append(f"packaging/rpm/patchcraft-launcher.spec Version != {ver}")
+          tar_url = f"releases/download/v{ver}/patchcraft-launcher-{ver}.tar.gz"
+          if tar_url not in flatpak:
+              errors.append(f"packaging/flatpak/dev.patchcraft.Launcher.yml missing {tar_url}")
+          if tar_sha not in flatpak:
+              errors.append("packaging/flatpak/dev.patchcraft.Launcher.yml tar sha256 != docs/latest.json")
+
+          if errors:
+              for err in errors:
+                  print(f"::error::{err}", file=sys.stderr)
+              sys.exit(1)
+          print(f"OK: packaging parity verified for v{ver}")
+          PY
