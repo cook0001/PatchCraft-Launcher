@@ -16,6 +16,11 @@ Fixes #(issue)
 - [ ] Verified launcher or documentation changes locally
 
 ## Checklist
-- [ ] Follows the [Code of Conduct](https://github.com/cook0001/Patchcraft-Launcher/blob/main/CODE_OF_CONDUCT.md) and repository guidelines
-- [ ] Sensitive credentials or internal files are not exposed
+- [ ] Follows the [Code of Conduct](https://github.com/cook0001/Patchcraft-Launcher/blob/main/CODE_OF_CONDUCT.md), [Contributing Policy](https://github.com/cook0001/Patchcraft-Launcher/blob/main/CONTRIBUTING.md), and `AGENTS.md` (including Manual Fork & Clone Only)
+- [ ] Sensitive credentials or unpublished internal files are not exposed
 - [ ] Relevant documentation updated accordingly
+- [ ] Exact verification commands (`bash -n docs/*.sh`, JSON validation, policy check + unit tests) ran and passed
+- [ ] Any AI-agent assistance used for this PR is disclosed below (or note "None")
+
+## AI-Agent Assistance Disclosure
+<!-- State whether an AI coding agent assisted with any part of this PR, which tool/model was used, and what was human-reviewed. -->
