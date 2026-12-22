@@ -5,6 +5,12 @@ All notable changes to the **PatchCraft Launcher** project will be documented in
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Removed decorative emojis from `CONTRIBUTING.md` headings and tightened wording across `CHANGELOG.md`, `docs/index.html`, and `docs/news.json`.
+
 ## [2.0.4] - 2026-12-18
 
 ### Fixed
@@ -54,7 +60,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - **Launcher UI Cleanup**: Moved to a neutral dark charcoal palette, separated RS3/OSRS hero artwork from title copy so text never overlaps game banners, moved the Dragonwilds trailer button to the lower-right corner, and simplified status chrome.
-- **Website, README & Store Banner**: Streamlined `README.md`, `launcher.patchcraft.dev`, and `3:1` store banners, adding Flatpak repository installation instructions alongside PPA, RPM, Pacman, Snap, Steam Deck, and AppImage.
+- **Website, README & Store Banner**: Updated `README.md`, `launcher.patchcraft.dev`, and `3:1` store banners, adding Flatpak repository installation instructions alongside PPA, RPM, Pacman, Snap, Steam Deck, and AppImage.
 
 ### Fixed
 - **Sandboxed World Ping**: Replaced host `ping` subprocesses with pure userspace TCP connect probes so World Ping works reliably inside Flatpak and Snap sandboxes.
@@ -181,7 +187,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Multi-Instance Client Manager**: Live tracking and management for multiple concurrent RuneLite, HDOS, and RS3 game clients with live process heartbeats and individual force-stop/kill controls.
 - **In-App Live Client Log Viewer**: Dedicated real-time terminal modal with ring-buffered streaming, level coloring, log source filters, token sanitization, and text export.
 - **Multi-GPU & Dedicated GPU Selector**: Automatic hardware detection of integrated and discrete GPUs with one-click Mesa and NVIDIA PRIME GPU offloading.
-- **Deep Link OAuth Protocol Handling**: Seamless authentication callback interception for `jagex://` and `jagex-launcher://` URLs on running instances and cold start.
+- **Deep Link OAuth Protocol Handling**: Direct authentication callback interception for `jagex://` and `jagex-launcher://` URLs on running instances and cold start.
 
 ### Fixed
 - **Custom Launch Command Template Expansion**: Fixed quoted argument tokenization in `%command%` launch wrappers for tools like `gamemoderun`, `mangohud`, and `gamescope`.
@@ -197,7 +203,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **AppImage Child Environment Isolation & RuneLite Launch Loop**: Isolated AppImage runtime variables when launching game clients so RuneLite no longer misidentifies the launcher AppImage as its own bundle and exits early.
 - **RuneLite & OSRS Process Lifecycle Tracking**: Improved process tracking across launcher-to-client handoff so game-running status persists smoothly after the bootstrap jar exits.
 - **OpenJDK 24+ ZGC Compatibility**: Automatically adjusts ZGC flags on OpenJDK 24+ where generational ZGC is enabled by default.
-- **AppImage FUSE2-Free Static Runtime**: Switched to a static AppImage runtime to run seamlessly on Ubuntu 24.04 and 26.04 without requiring legacy `libfuse.so.2`.
+- **AppImage FUSE2-Free Static Runtime**: Switched to a static AppImage runtime to run natively on Ubuntu 24.04 and 26.04 without requiring legacy `libfuse.so.2`.
 - **Application Menu Launching & Stale Desktop Override Resolution**: Resolved working-directory assumptions when creating `.desktop` entries and cleaned up stale user desktop overrides that shadowed system binaries.
 - **Single-Instance Lock & Window Focus**: Enforced single-instance locking so re-opening the launcher from the application menu restores and focuses the existing window instead of spawning duplicates.
 - **Wayland Window Presentation & Compatibility**: Added secondary window presentation fallbacks and display surface compatibility tuning across Wayland and X11 compositors.
@@ -212,7 +218,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.4.1] - 2026-09-30
 
 ### Fixed
-- **Ubuntu 24.04 (noble) and 26.04 (resolute) `t64` Dependency Resolution**: Updated Debian package dependencies with `t64` transitional alternatives for seamless `apt` installation on modern Ubuntu releases.
+- **Ubuntu 24.04 (noble) and 26.04 (resolute) `t64` Dependency Resolution**: Updated Debian package dependencies with `t64` transitional alternatives for clean `apt` installation on modern Ubuntu releases.
 - **Debian Packaging Rules**: Updated Debian packaging rules to skip scanning pre-compiled Electron binaries during Launchpad PPA cloud builds.
 - **Asynchronous OSRS Network Diagnostics**: Hardened background diagnostic probes against unhandled timeout rejections during network drops.
 
@@ -273,7 +279,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - **Initial Stable Release**: Native 64-bit Linux execution of RuneScape 3 NXT with zero Wine/Proton overhead.
-- **Multi-Client Dock for OSRS**: Seamless switching between RuneLite, HDOS, and the Official OSRS client.
+- **Multi-Client Dock for OSRS**: Direct switching between RuneLite, HDOS, and the Official OSRS client.
 - **Jagex Account Authentication**: Full OAuth 2.0 PKCE authentication with Cloudflare Turnstile webview support.
 - **Isolated OpenSSL 1.1 Compatibility**: Userspace `libssl1.1` provisioning resolving Ubuntu 22.04 and 24.04 library mismatches.
 - **Zero-RAM Mode**: Auto-closing launcher 1.5 seconds after game launch.
