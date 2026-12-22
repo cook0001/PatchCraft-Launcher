@@ -118,9 +118,11 @@ tar -xzf patchcraft-launcher-2.0.4.tar.gz
 ## Troubleshooting
 
 - **`NO_PUBKEY 7373B12CE03BEB4B` or unsigned `trusty InRelease` on Ubuntu 24.04 / 26.04:** Leftover files from Jagex's deprecated Ubuntu 14.04 APT instructions break `apt update`. PatchCraft Launcher does not use that repo; remove it with:
+
   ```bash
   sudo rm -f /etc/apt/sources.list.d/runescape.list /etc/apt/sources.list.d/runescape.sources && sudo apt update
   ```
+
 - **Missing `libssl1.1` on modern distros:** Do not force-install Ubuntu 20.04 `libssl1.1` packages into your host OS. PatchCraft Launcher isolates OpenSSL 1.1 in userspace for the RS3 client process only.
 - **AppImage fails to start on Ubuntu 24.04+ or Fedora:** Install FUSE 2 (`sudo apt install libfuse2t64` or `sudo dnf install fuse-libs`), or use the PPA / RPM / Flatpak package instead.
 - **Do not run with `sudo`:** Running as root writes root-owned files under `~/.config` and `~/.local/share`, breaking subsequent normal-user launches.

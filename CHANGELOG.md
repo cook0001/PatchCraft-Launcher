@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Removed decorative emojis from `CONTRIBUTING.md` headings and tightened wording across `CHANGELOG.md`, `docs/index.html`, and `docs/news.json`.
+- Fixed Markdown code-fence spacing in `README.md`.
 
 ## [2.0.4] - 2026-12-18
 
