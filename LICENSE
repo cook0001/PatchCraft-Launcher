@@ -1,26 +1,47 @@
 Proprietary Software License and Terms of Service
 
-Copyright (c) 2026 Daniel Cook. All rights reserved.
+Copyright (c) 2026 Daniel Cook (cook0001), d/b/a PatchCraft. All rights reserved.
 
 1. Grant of License:
-Subject to the terms and conditions of this Agreement, Daniel Cook ("Licensor") hereby grants you a personal, non-exclusive, non-transferable, revocable license to install and execute the binary executable version of PatchCraft Launcher (distributed under legacy package slug `linux-jagex-launcher`, "Software") solely for personal, non-commercial use on compatible Linux personal computers and gaming devices. Licensor expressly authorizes unmodified redistribution of official binary releases through Licensor-maintained distribution channels, including GitHub Releases, Flathub, Canonical Snap Store, and Launchpad PPA.
+Subject to the terms and conditions of this Agreement, Daniel Cook, d/b/a PatchCraft ("Licensor"), hereby grants you a personal, non-exclusive, non-transferable, revocable license to install and execute the unmodified binary executable version of PatchCraft Launcher (including legacy package slug `linux-jagex-launcher`, "Software") solely for personal, non-commercial use on compatible Linux personal computers and gaming devices. Licensor expressly authorizes unmodified redistribution of official binary releases solely through Licensor-maintained distribution channels, including official GitHub Releases, Flathub, Canonical Snap Store, Launchpad PPA, and official PatchCraft package repositories (`repo.patchcraft.dev`).
 
 2. Restrictions:
 You may not, and you agree not to, directly or indirectly:
-a. Copy, reproduce, distribute, publish, sublicense, rent, lease, or lend the Software or any portion thereof;
-b. Reverse engineer, decompile, disassemble, decrypt, extract, or otherwise attempt to derive the source code, underlying structure, or inner algorithms of the Software;
-c. Modify, adapt, translate, or create derivative works based upon the Software;
-d. Remove, alter, or obscure any proprietary notice, copyright mark, trade secret indicator, or trademark from the Software;
-e. Use the Software for any unauthorized, fraudulent, malicious, or commercial purposes.
+a. Copy, reproduce, distribute, mirror, re-host, publish, sublicense, rent, lease, sell, bundle, or lend the Software or any portion thereof outside Licensor-authorized channels;
+b. Reverse engineer, decompile, disassemble, decrypt, extract, or otherwise attempt to derive the source code, underlying structure, or inner algorithms of the Software, except to the extent expressly permitted by applicable mandatory law notwithstanding this limitation;
+c. Modify, adapt, translate, repackage, or create derivative works based upon the Software;
+d. Remove, alter, or obscure any proprietary notice, copyright notice, SPDX identifier, trade secret indicator, or trademark from the Software;
+e. Use the Software for any unauthorized, fraudulent, malicious, or commercial purposes without a separate written Commercial License from Licensor (https://patchcraft.dev/licensing/).
 
-3. Intellectual Property and Ownership:
-The Software is licensed, not sold. All rights, title, interest, and intellectual property in and to the Software—including but not limited to source code, binary assemblies, interfaces, graphics, audio, diagnostic tools, and associated documentation—are and shall remain the exclusive property of Daniel Cook.
+3. Intellectual Property, Ownership & Copyright Management Information:
+The Software is licensed, not sold. All rights, title, interest, and intellectual property in and to the Software—including source code, binary assemblies, bytecode, interfaces, graphics, audio, diagnostic tools, and documentation—remain the exclusive property of Daniel Cook (d/b/a PatchCraft). All copyright notices, author identifiers, license notices, and product identifiers embedded in the Software or its documentation constitute Copyright Management Information protected under 17 U.S.C. § 1202; intentional removal or alteration is prohibited by federal law.
 
-4. Disclaimer of Warranties:
-THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED, SECURE, OR ERROR-FREE.
+4. Feedback License:
+If you submit bug reports, diagnostic logs, suggestions, or feature requests regarding the Software, you grant Licensor a perpetual, irrevocable, worldwide, royalty-free license to use, modify, and incorporate such feedback without restriction, attribution obligation, or compensation.
 
-5. Limitation of Liability:
-IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, LOSS OF DATA, SYSTEM FAILURE, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+5. Third-Party Services, Accounts & Open-Source Components:
+The Software interacts with third-party services, game clients, and compatibility layers (including Jagex Accounts, RuneLite, HDOS, Wine, and Proton) operated by independent third parties. You are solely responsible for complying with Jagex Limited's Terms and Conditions, Game Rules, and Third-Party Client Guidelines. Licensor is not responsible or liable for account restrictions, suspensions, bans, credential loss, service outages, or third-party policy changes. Third-party open-source libraries bundled with the Software remain governed by their respective licenses as documented in bundled third-party notices; nothing in Section 2 restricts rights expressly granted under those third-party open-source licenses with respect to such components.
 
-6. Trademark Notice:
-RuneScape, Old School RuneScape, and Jagex are registered trademarks of Jagex Limited in the United Kingdom, the United States, and other countries. This Software is an independent project and is not affiliated with, endorsed by, sponsored by, or approved by Jagex Limited. All related trademarks, logos, and copyrights belong to their respective owners.
+6. Disclaimer of Warranties:
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED, SECURE, COMPATIBLE WITH FUTURE THIRD-PARTY UPDATES, OR ERROR-FREE.
+
+7. Limitation of Liability:
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LICENSOR OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES, LOSS OF DATA, ACCOUNT LOSS OR SUSPENSION, SYSTEM FAILURE, LOST PROFITS, OR OTHER LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF CERTAIN WARRANTIES OR LIMITATION OF CERTAIN DAMAGES; IN SUCH JURISDICTIONS, LICENSOR'S LIABILITY SHALL BE LIMITED TO THE MAXIMUM EXTENT PERMITTED BY LAW.
+
+8. Indemnification:
+To the maximum extent permitted by applicable law, you agree to indemnify, defend, and hold harmless Licensor from and against any third-party claims, damages, liabilities, costs, and reasonable attorneys' fees arising out of your breach of this Agreement, unauthorized redistribution or modification of the Software, or violation of applicable law or third-party terms.
+
+9. Termination, Enforcement & Commercial Remedies:
+This license terminates automatically without notice if you breach any material term of this Agreement; upon termination, you must cease all use and destroy all copies of the Software in your possession. Sections 2 through 12 survive termination.
+a. Equitable Relief: You acknowledge that unauthorized copying, reverse engineering, re-hosting, or commercial redistribution causes irreparable harm for which monetary damages alone are inadequate, entitling Licensor to seek immediate injunctive or equitable relief without posting bond.
+b. Commercial Infringement, Disgorgement & Liquidated Valuation: For any unauthorized commercial redistribution, repackaging, bundling, resale, or commercial exploitation of the Software, Licensor reserves all remedies available at law and equity, including federal copyright statutory damages (17 U.S.C. § 504), DMCA Copyright Management Information remedies (17 U.S.C. § 1203), and disgorgement of all gross revenues and profits attributable to such unauthorized use. Where actual commercial damages are impracticable to quantify precisely, commercial infringers agree to pay liquidated damages equal to three times (3x) Licensor's then-current published Commercial/OEM License fee (https://patchcraft.dev/licensing/, currently $2,499/year per product) per unauthorized commercial product or distribution channel, acknowledged as a reasonable pre-estimate of commercial licensing value and enforcement harm and not a penalty. This liquidated-damages provision applies solely to unauthorized commercial redistribution or exploitation and does not apply to non-commercial personal end users.
+c. Attorneys' Fees & Costs: In any legal action, arbitration, or enforcement proceeding arising out of or relating to this Agreement or infringement of Licensor's rights in the Software, the prevailing party shall be entitled to recover its reasonable attorneys' fees, court costs, and enforcement expenses.
+
+10. Export Control:
+You agree to comply with all applicable U.S. and international export control and economic sanctions laws and regulations applicable to the Software.
+
+11. Trademark Notice:
+RuneScape, Old School RuneScape, and Jagex are registered trademarks of Jagex Limited in the United Kingdom, the United States, and other countries. Steam and SteamOS are trademarks of Valve Corporation. Linux is the registered trademark of Linus Torvalds. This Software is an independent project and is not affiliated with, endorsed by, sponsored by, or approved by Jagex Limited or the RuneLite project. All trademarks, logos, and copyrights belong to their respective owners.
+
+12. Governing Law, Venue & General Provisions:
+This Agreement is governed by and construed in accordance with the laws of the United States and the State of Florida, without regard to conflict-of-law principles. Any dispute arising out of or relating to this Agreement shall be brought exclusively in the state or federal courts located in the State of Florida, and each party consents to personal jurisdiction and venue therein (except where mandatory consumer law in your jurisdiction requires otherwise). If any provision of this Agreement is held unenforceable, it shall be modified to the minimum extent necessary to be enforceable, and the remaining provisions shall remain in full force and effect. Failure to enforce any provision shall not constitute a waiver. This Agreement constitutes the entire agreement regarding the Software. For commercial licensing or legal inquiries, contact support@patchcraft.dev.
