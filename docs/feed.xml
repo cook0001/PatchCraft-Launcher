@@ -6,7 +6,27 @@
     <atom:link href="https://launcher.patchcraft.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Releases, packaging updates, and maintainer announcements for PatchCraft Launcher (unofficial Linux launcher for RuneScape &amp; Jagex Accounts).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>PatchCraft Launcher v2.0.5</title>
+      <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.5</link>
+      <guid isPermaLink="false">release-v2.0.5</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Release</category>
+      <description>CI: Anchor workflow uses regex and enable cancel-in-progress; Harden proprietary license terms, third-party notices, and SPDX/CMI compliance; Tighten docs, packaging scripts, and test copy.
+
+- Fixed: CI: Anchor workflow uses regex and enable cancel-in-progress
+- Changed: Harden proprietary license terms, third-party notices, and SPDX/CMI compliance
+- Changed: Tighten docs, packaging scripts, and test copy
+- Changed: Chore(deps)(deps): bump the minor-and-patch group with 6 updates
+- Changed: Configure shared slash commands (36a7651)
+- Changed: Dependencies: Override transitive semver to &gt;=7.8.6
+- Changed: Set cancel-in-progress true on private-workflow-lint.yml
+- Changed: Disable remote Actions npm cache on self-hosted runner
+- Changed: Fix template-injection, sync public zizmor config, and cache self-hosted lint tools
+- Changed: Add actionlint and high-severity zizmor workflow lint checks for private and public shell
+- Changed: Add public-shell agent policy guards and release sync allowlist</description>
+    </item>
     <item>
       <title>PatchCraft Launcher v2.0.4</title>
       <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.4</link>
@@ -74,7 +94,7 @@
 - Added: Self-Hosted Flatpak Repository: Added GPG-signed Flatpak repository publishing at https://repo.patchcraft.dev/flatpak/ with bundled OpenSSL 1.1, Java 21, and GTK2 (flatpak install --user https://repo.patchcraft.dev/flatpak/patchcraft.flatpakref).
 - Added: Vector App Icon: Replaced the raster app emblem with a flat-vector Penguin Knight SVG (resources/icon.svg) exported across all package icon sizes.
 - Changed: Launcher UI Cleanup: Moved to a neutral dark charcoal palette, separated RS3/OSRS hero artwork from title copy so text never overlaps game banners, moved the Dragonwilds trailer button to the lower-right corner, and simplified status chrome.
-- Changed: Website, README &amp; Store Banner: Streamlined README.md, launcher.patchcraft.dev, and 3:1 store banners, adding Flatpak repository installation instructions alongside PPA, RPM, Pacman, Snap, Steam Deck, and AppImage.
+- Changed: Website, README &amp; Store Banner: Reorganized README.md, launcher.patchcraft.dev, and 3:1 store banners, adding Flatpak repository installation instructions alongside PPA, RPM, Pacman, Snap, Steam Deck, and AppImage.
 - Fixed: Sandboxed World Ping: Replaced host ping subprocesses with pure userspace TCP connect probes so World Ping works reliably inside Flatpak and Snap sandboxes.
 - Fixed: Flatpak Sandbox Compatibility: Fixed sandbox XDG directory handling, desktop integration guards, bundled Java discovery for OSRS, Steam shortcut detection, and Flatpak update instructions.</description>
     </item>
@@ -235,7 +255,7 @@
 - Added: Multi-Instance Client Manager: Live tracking and management for multiple concurrent RuneLite, HDOS, and RS3 game clients with live process heartbeats and individual force-stop/kill controls.
 - Added: In-App Live Client Log Viewer: Dedicated real-time terminal modal with ring-buffered streaming, level coloring, log source filters, token sanitization, and text export.
 - Added: Multi-GPU &amp; Dedicated GPU Selector: Automatic hardware detection of integrated and discrete GPUs with one-click Mesa and NVIDIA PRIME GPU offloading.
-- Added: Deep Link OAuth Protocol Handling: Seamless authentication callback interception for jagex:// and jagex-launcher:// URLs on running instances and cold start.
+- Added: Deep Link OAuth Protocol Handling: Automatic authentication callback interception for jagex:// and jagex-launcher:// URLs on running instances and cold start.
 - Fixed: Custom Launch Command Template Expansion: Fixed quoted argument tokenization in %command% launch wrappers for tools like gamemoderun, mangohud, and gamescope.
 - Fixed: Process Lifecycle &amp; PID Recycling Safeguards: Added strict process identity checks before signaling child processes and safely pruned exited instances.
 - Fixed: Harmless Desktop Warning Classification: Automatically categorized non-fatal desktop subsystem notices (canberra-gtk-module, pk-gtk-module, ALSA, LWJGL, WARNING:) as warnings rather than red errors.
@@ -254,7 +274,7 @@
 - Fixed: AppImage Child Environment Isolation &amp; RuneLite Launch Loop: Isolated AppImage runtime variables when launching game clients so RuneLite no longer misidentifies the launcher AppImage as its own bundle and exits early.
 - Fixed: RuneLite &amp; OSRS Process Lifecycle Tracking: Improved process tracking across launcher-to-client handoff so game-running status persists smoothly after the bootstrap jar exits.
 - Fixed: OpenJDK 24+ ZGC Compatibility: Automatically adjusts ZGC flags on OpenJDK 24+ where generational ZGC is enabled by default.
-- Fixed: AppImage FUSE2-Free Static Runtime: Switched to a static AppImage runtime to run seamlessly on Ubuntu 24.04 and 26.04 without requiring legacy libfuse.so.2.
+- Fixed: AppImage FUSE2-Free Static Runtime: Switched to a static AppImage runtime to run out of the box on Ubuntu 24.04 and 26.04 without requiring legacy libfuse.so.2.
 - Fixed: Application Menu Launching &amp; Stale Desktop Override Resolution: Resolved working-directory assumptions when creating .desktop entries and cleaned up stale user desktop overrides that shadowed system binaries.
 - Fixed: Single-Instance Lock &amp; Window Focus: Enforced single-instance locking so re-opening the launcher from the application menu restores and focuses the existing window instead of spawning duplicates.
 - Fixed: Wayland Window Presentation &amp; Compatibility: Added secondary window presentation fallbacks and display surface compatibility tuning across Wayland and X11 compositors.
@@ -275,23 +295,6 @@
 - Fixed: Asynchronous OSRS Network Diagnostics: Hardened background diagnostic probes against unhandled timeout rejections during network drops.
 - Changed: PPA Source Package Build Resiliency: Added automatic retry and cooldown handling for Launchpad PPA multi-series uploads.
 - Changed: Website Organization &amp; Visual Polish: Re-architected the project website with centered block containers, comfortable side padding, left-aligned typography, official game crests, and anonymous screenshots.</description>
-    </item>
-    <item>
-      <title>PatchCraft Launcher v1.4.0</title>
-      <link>https://github.com/cook0001/Patchcraft-Launcher/releases</link>
-      <guid isPermaLink="false">release-v1.4.0</guid>
-      <pubDate>Wed, 30 Sep 2026 12:00:00 +0000</pubDate>
-      <category>Release</category>
-      <description>Native Linux System Tray Support: Added system tray integration with right-click context menu, fast character launch shortcuts, background minimize toggle, and persistent tray status; Quick Shortcuts &amp;...
-
-- Added: Native Linux System Tray Support: Added system tray integration with right-click context menu, fast character launch shortcuts, background minimize toggle, and persistent tray status.
-- Added: Quick Shortcuts &amp; Client Folders Hub: Added quick-open shortcuts in Settings to easily locate screenshots, logs, and game caches for RuneLite (~/.runelite), RuneScape 3 (~/.local/share/Jagex), and HDOS (~/.hdos).
-- Added: Desktop Shortcuts &amp; Icon Re-Registration: Added utility button in Settings to safely recreate or repair .desktop application launchers and multi-resolution icons (16x16 up to 1024x1024) for Linux Jagex Launcher, RuneLite, HDOS, and the Official OSRS client.
-- Added: Official Launchpad Ubuntu PPA: Full support for Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), and Ubuntu 22.04 LTS (jammy) via ppa:danielcook2016/linux-jagex-launcher with automated Launchpad cloud builds.
-- Added: Bit-for-Bit Reproducible Source Packaging: Added deterministic Debian source package generation and automated GPG signing for PPA releases.
-- Added: Flathub &amp; AppStream Compliance: Updated AppStream metainfo specification to satisfy 100% of Flathub Quality Guidelines with zero validation warnings.
-- Changed: Re-architected Debian packaging rules to install dual desktop entries and multi-resolution application icons.
-- Changed: Updated automated updater to handle in-place AppImage updates with SHA-256 verification and distribution-aware notifications.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,6 @@
 pkgbase = patchcraft-launcher-bin
 	pkgdesc = PatchCraft Launcher — unofficial native Linux launcher for RuneScape & Jagex Accounts
-	pkgver = 2.0.4
+	pkgver = 2.0.5
 	pkgrel = 1
 	url = https://launcher.patchcraft.dev/
 	arch = x86_64
@@ -26,7 +26,7 @@ pkgbase = patchcraft-launcher-bin
 	conflicts = linux-jagex-launcher
 	conflicts = jagex-launcher
 	replaces = linux-jagex-launcher-bin
-	source = https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.4/patchcraft-launcher_2.0.4_amd64.deb
-	sha256sums = 90aef3a1a0fe4b6e42a6f9cc45531de376cf05ec7e13fc69f22342fcab83f280
+	source = https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.5/patchcraft-launcher_2.0.5_amd64.deb
+	sha256sums = 675879cd21b6434abbe7bcf2828fed3c2d6221da4acacb5a1a6b029c77665c46
 
 pkgname = patchcraft-launcher-bin

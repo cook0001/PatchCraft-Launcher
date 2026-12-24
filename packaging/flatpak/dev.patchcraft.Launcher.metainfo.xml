@@ -59,6 +59,12 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="2.0.5" date="2026-12-23" type="stable">
+      <url type="details">https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.5</url>
+      <description>
+        <p>CI: Anchor workflow uses regex and enable cancel-in-progress; Harden proprietary license terms, third-party notices, and SPDX/CMI compliance; Tighten docs, packaging scripts, and test copy; Chore(deps)(deps): bump the minor-and-patch group with 6 updates; Configure shared slash commands (36a7651); Dependencies: Override transitive semver to &gt;=7.8.6.</p>
+      </description>
+    </release>
     <release version="2.0.4" date="2026-12-18" type="stable">
       <url type="details">https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.4</url>
       <description>

@@ -1,5 +1,5 @@
 Name:           patchcraft-launcher
-Version:        2.0.4
+Version:        2.0.5
 Release:        1%{?dist}
 Summary:        Unofficial native Linux launcher for RuneScape & Jagex Accounts
 License:        Proprietary
@@ -114,6 +114,9 @@ install -m 0644 %{SOURCE8} %{buildroot}%{_datadir}/icons/hicolor/16x16/apps/dev.
 %{_datadir}/icons/hicolor/*/apps/dev.patchcraft.Launcher.png
 
 %changelog
+* Wed Dec 23 2026 Daniel Cook <danielcook2016@outlook.com> - 2.0.5-1
+- Release v2.0.5: CI: Anchor workflow uses regex and enable cancel-in-progress; Harden proprietary license terms, third-party notices, and SPDX/CMI compliance; Tighten docs, packaging scripts, and test copy
+
 * Fri Dec 18 2026 Daniel Cook <danielcook2016@outlook.com> - 2.0.4-1
 - Release v2.0.4: Dependencies: Override vulnerable minimatch and tar versions and update ws and electron (45.7.0); Website: Update launcher.patchcraft.dev navigation versions, pre-v1.4.8 changelog links, and ARM64 release link; Dependencies: Update bytenode (2.2.0), vite (8.4.2), sharp (0.35.6), and minor/patch dev dependencies
 

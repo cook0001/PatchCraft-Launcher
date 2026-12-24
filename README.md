@@ -28,8 +28,8 @@ sudo apt install -y patchcraft-launcher
 Or install the standalone `.deb` from [Releases](https://github.com/cook0001/Patchcraft-Launcher/releases):
 
 ```bash
-curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/patchcraft-launcher_2.0.4_amd64.deb
-sudo apt install ./patchcraft-launcher_2.0.4_amd64.deb
+curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/patchcraft-launcher_2.0.5_amd64.deb
+sudo apt install ./patchcraft-launcher_2.0.5_amd64.deb
 ```
 
 ### Fedora, Nobara, RHEL, and openSUSE (Signed RPM Repo)
@@ -92,19 +92,19 @@ curl -sSL https://launcher.patchcraft.dev/deck-install.sh | bash
 ### AppImage and Portable Tarball
 
 ```bash
-curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/PatchCraft-Launcher-2.0.4.AppImage
-chmod +x PatchCraft-Launcher-2.0.4.AppImage
-./PatchCraft-Launcher-2.0.4.AppImage
+curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/PatchCraft-Launcher-2.0.5.AppImage
+chmod +x PatchCraft-Launcher-2.0.5.AppImage
+./PatchCraft-Launcher-2.0.5.AppImage
 ```
 
 Tarball with SHA-256 verification:
 
 ```bash
-curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/patchcraft-launcher-2.0.4.tar.gz
+curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/patchcraft-launcher-2.0.5.tar.gz
 curl -LO https://github.com/cook0001/Patchcraft-Launcher/releases/latest/download/SHA256SUMS.txt
 sha256sum -c SHA256SUMS.txt --ignore-missing
-tar -xzf patchcraft-launcher-2.0.4.tar.gz
-./patchcraft-launcher-2.0.4/patchcraft-launcher
+tar -xzf patchcraft-launcher-2.0.5.tar.gz
+./patchcraft-launcher-2.0.5/patchcraft-launcher
 ```
 
 ## What It Includes
@@ -118,11 +118,9 @@ tar -xzf patchcraft-launcher-2.0.4.tar.gz
 ## Troubleshooting
 
 - **`NO_PUBKEY 7373B12CE03BEB4B` or unsigned `trusty InRelease` on Ubuntu 24.04 / 26.04:** Leftover files from Jagex's deprecated Ubuntu 14.04 APT instructions break `apt update`. PatchCraft Launcher does not use that repo; remove it with:
-
   ```bash
   sudo rm -f /etc/apt/sources.list.d/runescape.list /etc/apt/sources.list.d/runescape.sources && sudo apt update
   ```
-
 - **Missing `libssl1.1` on modern distros:** Do not force-install Ubuntu 20.04 `libssl1.1` packages into your host OS. PatchCraft Launcher isolates OpenSSL 1.1 in userspace for the RS3 client process only.
 - **AppImage fails to start on Ubuntu 24.04+ or Fedora:** Install FUSE 2 (`sudo apt install libfuse2t64` or `sudo dnf install fuse-libs`), or use the PPA / RPM / Flatpak package instead.
 - **Do not run with `sudo`:** Running as root writes root-owned files under `~/.config` and `~/.local/share`, breaking subsequent normal-user launches.
